@@ -1195,7 +1195,7 @@ fun EliteTravelsApp() {
                         colors = ButtonDefaults.buttonColors(containerColor = NavyPrimary, contentColor = Color.White),
                         modifier = Modifier.fillMaxWidth()
                     ) {
-                        Icon(Icons.Default.Stamp, contentDescription = null, tint = GoldAccent)
+                        Icon(Icons.Default.Approval, contentDescription = null, tint = GoldAccent)
                         Spacer(modifier = Modifier.width(6.dp))
                         Text("Upload Exact Stamp Image", fontWeight = FontWeight.Bold)
                     }
@@ -1282,7 +1282,7 @@ fun EliteTravelsApp() {
                             border = BorderStroke(1.dp, GoldAccent),
                             modifier = Modifier.weight(1f)
                         ) {
-                            Icon(Icons.Default.Stamp, contentDescription = null, tint = GoldAccent, modifier = Modifier.size(16.dp))
+                            Icon(Icons.Default.Approval, contentDescription = null, tint = GoldAccent, modifier = Modifier.size(16.dp))
                             Spacer(modifier = Modifier.width(4.dp))
                             Text("Stamp", color = Color.White, fontSize = 12.sp)
                         }
@@ -1503,7 +1503,7 @@ fun FlyersTabScreen(
                             shape = RoundedCornerShape(12.dp),
                             modifier = Modifier.weight(1f)
                         ) {
-                            Icon(Icons.Default.Stamp, contentDescription = null, tint = GoldAccent, modifier = Modifier.size(16.dp))
+                            Icon(Icons.Default.Approval, contentDescription = null, tint = GoldAccent, modifier = Modifier.size(16.dp))
                             Spacer(modifier = Modifier.width(4.dp))
                             Text("Brand Stamp", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                         }
